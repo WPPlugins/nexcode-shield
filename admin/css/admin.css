@@ -1,0 +1,333 @@
+/**
+ * Nexcode Shield - admin styles.
+ * WordPress-native, restrained blue accents.
+ */
+
+.saalsg {
+	--saalsg-blue: #2271b1;
+	--saalsg-blue-dark: #135e96;
+	--saalsg-border: #dcdce0;
+	--saalsg-muted: #646970;
+	--saalsg-subtle: #787c82;
+	color: #1e1e1e;
+}
+
+.saalsg .saalsg-h1 {
+	font-size: 23px;
+	font-weight: 600;
+	margin: 0 0 6px;
+}
+
+.saalsg .saalsg-subtle {
+	color: var(--saalsg-muted);
+	font-size: 13px;
+}
+
+.saalsg .saalsg-subtle--lead {
+	margin: 0 0 20px;
+	max-width: 760px;
+}
+
+.saalsg .saalsg-pageheader {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 20px;
+	flex-wrap: wrap;
+	margin-bottom: 18px;
+}
+
+.saalsg .saalsg-actions {
+	display: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+/* Status dot */
+.saalsg .saalsg-dot {
+	display: inline-block;
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	margin-right: 6px;
+	vertical-align: middle;
+}
+.saalsg .saalsg-dot--on { background: #46b450; }
+.saalsg .saalsg-dot--off { background: #a7aaad; }
+
+/* Cards */
+.saalsg .saalsg-card {
+	background: #fff;
+	border: 1px solid var(--saalsg-border);
+	border-radius: 4px;
+	margin-bottom: 16px;
+}
+.saalsg .saalsg-pad { padding: 18px 20px; }
+.saalsg .saalsg-card__head {
+	padding: 13px 16px;
+	border-bottom: 1px solid var(--saalsg-border);
+	font-weight: 600;
+	font-size: 14px;
+}
+.saalsg .saalsg-card__title {
+	font-weight: 600;
+	font-size: 14px;
+	margin-bottom: 4px;
+}
+
+/* Metric cards grid */
+.saalsg .saalsg-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 14px;
+	margin-bottom: 18px;
+}
+.saalsg .saalsg-card--metric { padding: 15px 16px; margin-bottom: 0; }
+.saalsg .saalsg-card__label {
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .05em;
+	color: var(--saalsg-subtle);
+	margin-bottom: 8px;
+}
+.saalsg .saalsg-card__value { font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+.saalsg .saalsg-card__sub { font-size: 12px; color: var(--saalsg-muted); }
+
+/* Two column grid */
+.saalsg .saalsg-grid {
+	display: grid;
+	grid-template-columns: 1.4fr 1fr;
+	gap: 18px;
+	align-items: start;
+}
+@media (max-width: 782px) {
+	.saalsg .saalsg-grid { grid-template-columns: 1fr; }
+}
+
+/* Attention banner */
+.saalsg .saalsg-attention {
+	background: #fcf9e8;
+	border: 1px solid #f0e6a6;
+	border-left: 4px solid #dba617;
+	border-radius: 4px;
+	padding: 13px 16px;
+	margin-bottom: 18px;
+}
+.saalsg .saalsg-attention__title { font-weight: 600; font-size: 13px; margin-bottom: 6px; }
+.saalsg .saalsg-attention__row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	font-size: 13px;
+	color: var(--saalsg-muted);
+	padding: 3px 0;
+}
+
+/* Log rows */
+.saalsg .saalsg-logrow {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 11px 16px;
+	border-bottom: 1px solid #f0f0f1;
+}
+.saalsg .saalsg-logrow__desc { font-size: 13px; }
+.saalsg .saalsg-logrow__meta { font-size: 12px; color: var(--saalsg-subtle); }
+.saalsg .saalsg-empty { padding: 28px 16px; text-align: center; color: var(--saalsg-subtle); font-size: 13px; }
+
+/* Key/value */
+.saalsg .saalsg-kv { padding: 6px 16px 14px; }
+.saalsg .saalsg-kv__row {
+	display: flex;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 9px 0;
+	border-bottom: 1px solid #f0f0f1;
+	font-size: 13px;
+}
+.saalsg .saalsg-kv__k { color: var(--saalsg-muted); }
+.saalsg .saalsg-kv__v { font-weight: 600; text-align: right; }
+
+/* Badges */
+.saalsg .saalsg-badge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 2px 8px;
+	border-radius: 10px;
+	text-transform: uppercase;
+	letter-spacing: .03em;
+}
+.saalsg .saalsg-badge--info { background: #e5f0f8; color: #0a4b78; }
+.saalsg .saalsg-badge--notice { background: #e8f3e8; color: #1a6b2b; }
+.saalsg .saalsg-badge--warning { background: #fcf3d6; color: #8a6116; }
+.saalsg .saalsg-badge--error { background: #fcebec; color: #8a1f22; }
+
+/* Toggles / switches */
+.saalsg .saalsg-toggle { display: flex; align-items: center; gap: 11px; cursor: pointer; }
+.saalsg .saalsg-check { display: flex; align-items: center; gap: 9px; font-size: 13px; padding: 7px 0; cursor: pointer; }
+.saalsg .saalsg-radio { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; padding: 7px 0; cursor: pointer; }
+
+/* Presets */
+.saalsg .saalsg-presets { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 14px; }
+.saalsg .saalsg-preset {
+	background: #f6f7f7;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 7px 14px;
+	font-size: 13px;
+	cursor: pointer;
+}
+.saalsg .saalsg-preset.is-active {
+	background: #f0f6fc;
+	border-color: var(--saalsg-blue);
+	color: var(--saalsg-blue);
+	font-weight: 600;
+}
+.saalsg .saalsg-inline { display: flex; align-items: center; gap: 10px; font-size: 13px; margin: 10px 0; }
+
+.saalsg .saalsg-hidden { display: none; }
+.saalsg .saalsg-custom-roles {
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid #f0f0f1;
+}
+
+/* Notes */
+.saalsg .saalsg-note {
+	border-radius: 4px;
+	padding: 14px 18px;
+	margin-bottom: 18px;
+	font-size: 13px;
+	line-height: 1.6;
+}
+.saalsg .saalsg-note--info { background: #f0f6fc; border: 1px solid #c5d9ed; color: #1e3a5f; }
+.saalsg .saalsg-note--danger { background: #fcf0f1; border: 1px solid #f1c3c4; border-left: 4px solid #b32d2e; color: #5a1a1b; }
+
+.saalsg .saalsg-submit { margin-top: 8px; }
+
+/* Username head */
+.saalsg .saalsg-userhead {
+	display: flex;
+	gap: 24px;
+	flex-wrap: wrap;
+	padding-bottom: 14px;
+	border-bottom: 1px solid #f0f0f1;
+	margin-bottom: 16px;
+}
+.saalsg .saalsg-userhead__v { font-size: 16px; font-weight: 600; }
+.saalsg .saalsg-label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.saalsg .saalsg-validation { font-size: 12px; margin-top: 6px; min-height: 16px; }
+.saalsg .saalsg-validation.is-ok { color: #1a6b2b; }
+.saalsg .saalsg-validation.is-error { color: #b32d2e; }
+.saalsg .saalsg-hints { margin: 14px 0 18px; padding-left: 18px; font-size: 12px; color: var(--saalsg-muted); line-height: 1.7; }
+.saalsg .saalsg-reauth {
+	background: #f6f7f7;
+	border: 1px solid var(--saalsg-border);
+	border-radius: 4px;
+	padding: 14px;
+	margin-bottom: 16px;
+	max-width: 420px;
+}
+
+/* Logs bar + table */
+.saalsg .saalsg-logbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.saalsg .saalsg-tabs { display: flex; gap: 2px; background: #fff; border: 1px solid var(--saalsg-border); border-radius: 4px; padding: 2px; }
+.saalsg .saalsg-tab {
+	padding: 6px 12px;
+	font-size: 13px;
+	border-radius: 3px;
+	text-decoration: none;
+	color: var(--saalsg-muted);
+}
+.saalsg .saalsg-tab.is-active { background: var(--saalsg-blue); color: #fff; }
+.saalsg .saalsg-table { width: 100%; border-collapse: collapse; }
+.saalsg .saalsg-table th {
+	text-align: left;
+	background: #f6f7f7;
+	border-bottom: 1px solid var(--saalsg-border);
+	font-size: 11px;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+	color: var(--saalsg-subtle);
+	padding: 10px 16px;
+}
+.saalsg .saalsg-table td { padding: 12px 16px; border-bottom: 1px solid #f0f0f1; font-size: 13px; vertical-align: top; }
+.saalsg .saalsg-pager { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font-size: 12px; color: var(--saalsg-subtle); }
+.saalsg .saalsg-pager__btns { display: flex; gap: 4px; }
+.saalsg .saalsg-pager__btns .disabled { opacity: .5; pointer-events: none; }
+
+/* Settings rows */
+.saalsg .saalsg-settingrow {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	padding: 12px 18px;
+	border-bottom: 1px solid #f6f7f7;
+}
+.saalsg .saalsg-settingrow--stack { flex-direction: column; align-items: flex-start; }
+.saalsg .saalsg-checkgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 4px 18px; width: 100%; margin-top: 6px; }
+.saalsg .saalsg-danger-btn { color: #b32d2e; border-color: #b32d2e; }
+
+/* Switch control */
+.saalsg .saalsg-switch { position: relative; display: inline-block; width: 40px; height: 22px; flex-shrink: 0; }
+.saalsg .saalsg-switch input { opacity: 0; width: 0; height: 0; }
+.saalsg .saalsg-switch span {
+	position: absolute;
+	inset: 0;
+	background: #c3c4c7;
+	border-radius: 22px;
+	transition: .2s;
+	cursor: pointer;
+}
+.saalsg .saalsg-switch span::before {
+	content: "";
+	position: absolute;
+	height: 16px;
+	width: 16px;
+	left: 3px;
+	top: 3px;
+	background: #fff;
+	border-radius: 50%;
+	transition: .2s;
+}
+.saalsg .saalsg-switch input:checked + span { background: var(--saalsg-blue); }
+.saalsg .saalsg-switch input:checked + span::before { transform: translateX(18px); }
+
+/* Diagnostics */
+.saalsg .saalsg-diagsummary { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+.saalsg .saalsg-diagsummary__item {
+	background: #fff;
+	border: 1px solid var(--saalsg-border);
+	border-radius: 4px;
+	padding: 10px 16px;
+	display: flex;
+	align-items: center;
+	gap: 9px;
+	font-size: 13px;
+}
+.saalsg .saalsg-state { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+.saalsg .saalsg-state--pass { background: #46b450; }
+.saalsg .saalsg-state--warning { background: #dba617; }
+.saalsg .saalsg-state--fail { background: #b32d2e; }
+.saalsg .saalsg-state--muted { background: #a7aaad; }
+.saalsg .saalsg-diagrow { display: flex; align-items: flex-start; gap: 14px; padding: 13px 18px; border-bottom: 1px solid #f0f0f1; }
+.saalsg .saalsg-diagrow__label { font-size: 13px; font-weight: 600; }
+.saalsg .saalsg-diagrow__detail { font-size: 12px; color: var(--saalsg-muted); }
+.saalsg .saalsg-statebadge {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 3px 9px;
+	border-radius: 10px;
+	white-space: nowrap;
+	color: #fff;
+}
+.saalsg .saalsg-statebadge.saalsg-state--pass { background: #46b450; }
+.saalsg .saalsg-statebadge.saalsg-state--warning { background: #dba617; }
+.saalsg .saalsg-statebadge.saalsg-state--fail { background: #b32d2e; }
+.saalsg .saalsg-statebadge.saalsg-state--muted { background: #a7aaad; }
+
+/* Session warning dialog styles live in admin/css/session.css. */

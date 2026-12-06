@@ -1,0 +1,74 @@
+/**
+ * Nexcode Shield - session warning dialog.
+ * Loaded only when idle enforcement is active (or on plugin screens for preview).
+ * Selectors are scoped to #saalsg-warning-overlay so they cannot restyle core UI.
+ */
+
+#saalsg-warning-overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 100000;
+	background: rgba(0, 0, 0, .45);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 20px;
+}
+
+#saalsg-warning-overlay .saalsg-dialog {
+	background: #fff;
+	border-radius: 8px;
+	width: 420px;
+	max-width: 100%;
+	padding: 26px;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+#saalsg-warning-overlay .saalsg-dialog__title {
+	margin: 0 0 12px;
+	font-size: 17px;
+	font-weight: 600;
+}
+
+#saalsg-warning-overlay .saalsg-dialog__body {
+	margin: 0 0 16px;
+	font-size: 13px;
+	color: #50575e;
+	line-height: 1.6;
+}
+
+#saalsg-warning-overlay .saalsg-countdown {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+#saalsg-warning-overlay .saalsg-countdown__num {
+	font-size: 40px;
+	font-weight: 700;
+	font-variant-numeric: tabular-nums;
+	color: #2271b1;
+}
+
+#saalsg-warning-overlay .saalsg-countdown__num.is-urgent {
+	color: #b32d2e;
+}
+
+#saalsg-warning-overlay .saalsg-countdown__label {
+	font-size: 12px;
+	color: #787c82;
+}
+
+#saalsg-warning-overlay .saalsg-dialog__btns {
+	display: flex;
+	gap: 10px;
+}
+
+#saalsg-warning-overlay .saalsg-dialog__btns .button {
+	flex: 0 0 auto;
+}
+
+#saalsg-warning-overlay .saalsg-dialog__btns .button-primary {
+	flex: 1;
+	text-align: center;
+}
